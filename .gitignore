@@ -1,0 +1,9 @@
+# Build artifacts
+demo/target/
+**/target/
+*.class
+
+# IDE and local server files
+.vscode/
+.idea/
+*.log
